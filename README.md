@@ -1,4 +1,5 @@
-<img width="979" height="652" alt="image" src="https://github.com/user-attachments/assets/8ae76e12-5914-4c54-a924-ea93f815afaa" />
+<img width="1016" height="727" alt="image" src="https://github.com/user-attachments/assets/32007e2c-d5a7-4758-aa7e-03b9c8bcc5be" />
+
 (focalors by meee)
 
 <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/d99c588f-1167-4114-9b30-5f34b04cb699" />
